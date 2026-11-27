@@ -63,7 +63,7 @@ tag:
 - [Karpathy用3.5小时带你搞懂大模型底层逻辑](https://www.bilibili.com/video/BV11vJ962ErR/?spm_id_from=333.788.videopod.sections&vd_source=f18bec443cbf5c704e26577d5399183b)
 - [2026版LangChain教程-康师傅](https://www.bilibili.com/video/BV1rv7A6oEeP/?spm_id_from=333.788.player.switch&vd_source=f18bec443cbf5c704e26577d5399183b&p=2)
 
-## agent框架
+### agent框架
 - [langchain](https://docs.langchain.com/)
 - [langchain中文版](https://www.langchain.com.cn/docs/introduction/)
 - [langchain4j](https://docs.langchain4j.dev/)
