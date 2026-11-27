@@ -16,4 +16,4 @@ tag:
 
 参考视频：[实战编译Java源码](https://www.bilibili.com/video/BV1zT4y177Zf/?spm_id_from=333.337.search-card.all.click&vd_source=f18bec443cbf5c704e26577d5399183b)
 ### 方法二：
-在[openjdk的github仓库](https://github.com/openjdk/jdk/tree/jdk8-b120)下载，由于有100多M，所以下载会很忙，建议用第一种方法
+在[openjdk的github仓库](https://github.com/openjdk/jdk/tree/jdk8-b120)下载，由于有100多M，所以下载会很慢，建议用第一种方法
