@@ -1,9 +1,9 @@
 ---
 title: 前端学习路线图
-icon: mdi:blog
-order: 2
+icon: material-symbols:map
+order: 4
 category:
-  - 个人博客
+  - 学习路线图
 tag:
   - 文档记录
 ---

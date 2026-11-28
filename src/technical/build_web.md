@@ -1,7 +1,7 @@
 ---
 title: 搭建自己的github博客
 icon: mdi:blog
-order: 2
+order: 5
 category:
   - 个人博客
 tag:
