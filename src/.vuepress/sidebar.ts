@@ -46,6 +46,16 @@ export default sidebar({
                   "openjdk_download",
               ]
           },
+          {
+              text: "学习路线图",
+              icon: "icon-park:map",
+              prefix: "learning-roadmap/",
+              collapsible: true,
+              expanded: true,
+              children: [
+                  "frontend",
+              ]
+          },
                  "build_web",
       ],
     },

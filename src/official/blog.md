@@ -57,6 +57,7 @@ tag:
 - [ai-agent-book](https://github.com/bojieli/ai-agent-book)
 - [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero)
 - [大模型ACP认证教程](https://github.com/AlibabaCloudDocs/aliyun_acp_learning/blob/main/%E5%A4%A7%E6%A8%A1%E5%9E%8BACP%E8%AE%A4%E8%AF%81%E6%95%99%E7%A8%8B/C1_%E8%AF%BE%E7%A8%8B%E5%87%86%E5%A4%87/1_1_%E9%85%8D%E7%BD%AEAI%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83.ipynb)
+- [ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook)
 
 ### 视频教程
 - [deeplearning.ai](https://learn.deeplearning.ai/courses/ai-for-everyone/lesson/i76hs/machine-learning)
@@ -72,8 +73,14 @@ tag:
 - [Spring AI Alibaba Examples](https://github.com/spring-ai-alibaba/examples)
 
 ### 项目
-- [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md)
+- [cc-mini（Python 版本的极简复刻项目）](https://github.com/e10nMa2k/cc-mini)
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher/tree/main)
 - [OpenHands](https://github.com/OpenHands/OpenHands)
 - [DataAgent](https://github.com/spring-ai-alibaba/DataAgent/tree/main)
+
+### Claude Code 源码
+- [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md)
+- [深入 Claude Code 源码](https://github.com/luyao618/Claude-Code-Source-Study)
+- [Claude Code 泄露完整版客户端源码镜像](https://github.com/didilili/claude-code-source-mirror)
+- [Claude Code 源码还原](https://github.com/hamings1/Claude-Code)
 
