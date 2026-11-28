@@ -1,5 +1,5 @@
 ---
-title: go语言学习路线图
+title: Go语言学习路线图
 icon: material-symbols:map
 order: 2
 category:

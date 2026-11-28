@@ -54,6 +54,8 @@ export default sidebar({
               expanded: true,
               children: [
                   "frontend",
+                  "go",
+                  "python",
               ]
           },
                  "build_web",
