@@ -1,7 +1,7 @@
 ---
 title: 前端学习路线图
 icon: material-symbols:map
-order: 4
+order: 1
 category:
   - 学习路线图
 tag:

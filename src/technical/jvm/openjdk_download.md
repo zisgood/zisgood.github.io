@@ -1,7 +1,7 @@
 ---
 title: openjdk下载
 icon: material-symbols:download
-order: 3
+order: 1
 category:
   - openjdk下载
 tag:

@@ -1,7 +1,7 @@
 ---
 title: git问题
 icon: material-symbols:error
-order: 2
+order: 1
 category:
   - git报错
 tag:
