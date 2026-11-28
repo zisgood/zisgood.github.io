@@ -72,6 +72,7 @@ tag:
 - [Spring AI Alibaba Examples](https://github.com/spring-ai-alibaba/examples)
 
 ### 项目
+- [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md)
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher/tree/main)
 - [OpenHands](https://github.com/OpenHands/OpenHands)
 - [DataAgent](https://github.com/spring-ai-alibaba/DataAgent/tree/main)
