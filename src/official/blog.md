@@ -5,7 +5,8 @@ order: 2
 category:
   - 技术博客
 tag:
-  - java面试
+  - Java
+  - AI
 ---
 
 ## 技术
@@ -37,6 +38,7 @@ tag:
   - [A Tour of Go](https://golang.google.cn/tour/welcome/1)
   - [How to Write Go Code](https://golang.google.cn/doc/code)
 - [TypeScript Handbook](https://www.runoob.com/manual/gitbook/TypeScript/_book/)
+- [Star History](https://github.com/star-history/star-history)
 
 ## AI
 ### 博客
