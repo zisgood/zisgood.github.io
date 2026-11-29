@@ -78,10 +78,12 @@ tag:
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher/tree/main)
 - [OpenHands](https://github.com/OpenHands/OpenHands)
 - [DataAgent](https://github.com/spring-ai-alibaba/DataAgent/tree/main)
-- [Pi](https://github.com/earendil-works/pi)
+- [Pi 项目源码](https://github.com/earendil-works/pi)
+- [Pi agent 学习指南](https://github.com/zhoujianbin/pi-agent-guide)
 
 ### Claude Code 源码
-- [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md)
+- [Learn Claude Code -- 真正的 Agent Harness 工程](https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md)
+- [Learn Claude Code — 源码深度解析](https://github.com/pengr/learn-claude-code)
 - [深入 Claude Code 源码](https://github.com/luyao618/Claude-Code-Source-Study)
 - [Claude Code 泄露完整版客户端源码镜像](https://github.com/didilili/claude-code-source-mirror)
 - [Claude Code 源码还原](https://github.com/hamings1/Claude-Code)
