@@ -3,7 +3,7 @@ title: AI agent
 icon: selfhst:hermes-agent
 order: 1
 category:
-  - agent技术
+  - AI
 tag:
   - AI agent
 ---

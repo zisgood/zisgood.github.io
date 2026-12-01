@@ -3,7 +3,7 @@ title: 网页链接
 icon: selfhst:streamlink
 order: 3
 category:
-  - 网页链接
+  - 资源导航
 tag:
   - 链接记录
 ---

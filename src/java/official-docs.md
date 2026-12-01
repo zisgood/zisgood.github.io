@@ -3,7 +3,7 @@ title: Java技术文档
 icon: selfhst:java
 order: 1
 category:
-  - 官方文档
+  - Java 后端
 tag:
   - java基础
   - spring文档

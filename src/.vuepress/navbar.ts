@@ -6,10 +6,4 @@ export default navbar([
     icon: "house",
     link: "/",
   },
-  {
-    text: "文档",
-    icon: "book",
-    link: "/catalogue",
-  },
-
 ]);

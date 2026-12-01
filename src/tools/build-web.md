@@ -3,7 +3,7 @@ title: 搭建自己的github博客
 icon: selfhst:domain-monitor
 order: 5
 category:
-  - 个人博客
+  - 开发工具
 tag:
   - 文档记录
 ---

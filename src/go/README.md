@@ -1,5 +1,5 @@
 ---
-title: "官方文档|个人博客"
+title: Go
 index: false
 dir:
   order: 2

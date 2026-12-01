@@ -73,7 +73,31 @@ export default hopeTheme({
   // 加密配置
   encrypt: {
     config: {
-      "/technical/": {
+      "/frontend/": {
+        hint: "Password",
+        password: "4656",
+      },
+      "/go/": {
+        hint: "Password",
+        password: "4656",
+      },
+      "/python/": {
+        hint: "Password",
+        password: "4656",
+      },
+      "/java/": {
+        hint: "Password",
+        password: "4656",
+      },
+      "/ai/": {
+        hint: "Password",
+        password: "4656",
+      },
+      "/computer/": {
+        hint: "Password",
+        password: "4656",
+      },
+      "/tools/": {
         hint: "Password",
         password: "4656",
       },

@@ -1,5 +1,5 @@
 ---
-title: 技术文档
+title: 前端
 index: false
 dir:
   order: 1

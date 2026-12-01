@@ -3,81 +3,85 @@ import {sidebar} from "vuepress-theme-hope";
 export default sidebar({
     "/": [
         {
-            text: "技术文档",
+            text: "前端",
+            icon: "selfhst:html5",
+            prefix: "frontend/",
+            collapsible: true,
+            expanded: false,
+            children: ["roadmap", "links"],
+        },
+        {
+            text: "Go",
+            icon: "selfhst:golang",
+            prefix: "go/",
+            collapsible: true,
+            expanded: false,
+            children: ["roadmap", "links"],
+        },
+        {
+            text: "Python",
+            icon: "selfhst:python",
+            prefix: "python/",
+            collapsible: true,
+            expanded: false,
+            children: ["roadmap"],
+        },
+        {
+            text: "Java 后端",
+            icon: "selfhst:java",
+            prefix: "java/",
+            collapsible: true,
+            expanded: false,
+            children: ["openjdk-download", "official-docs", "blogs"],
+        },
+        {
+            text: "AI",
+            icon: "selfhst:hermes-agent",
+            prefix: "ai/",
+            collapsible: true,
+            expanded: false,
+            children: ["agent"],
+        },
+        {
+            text: "计算机基础",
+            icon: "icon-park:computer",
+            prefix: "computer/",
+            collapsible: true,
+            expanded: false,
+            children: [
+                {
+                    text: "数据结构",
+                    icon: "icon-park:tree-list",
+                    prefix: "data-structure/",
+                    collapsible: true,
+                    expanded: false,
+                    children: ["array"],
+                },
+            ],
+        },
+        {
+            text: "开发工具",
             icon: "laptop-code",
-            prefix: "technical/",
-            children: [
-                {
-                    text: "计算机基础",
-                    icon: "icon-park:computer",
-                    prefix: "computer/",
-                    collapsible: true,
-                    expanded: false,
-                    children: [
-                        {
-                            text: "数据结构",
-                            icon: "icon-park:tree-list",
-                            prefix: "data-structure/",
-                            collapsible: true,
-                            expanded: false,
-                            children: [
-                                "data-structure",
-                            ]
-                        },
-                    ]
-                },
-                {
-                    text: "错误处理",
-                    icon: "icon-park:error",
-                    prefix: "error/",
-                    collapsible: true,
-                    expanded: false,
-                    children: [
-                        "git",
-                    ]
-                },
-                {
-                    text: "JVM",
-                    icon: "icon-park:coffee-machine",
-                    prefix: "jvm/",
-                    collapsible: true,
-                    expanded: false,
-                    children: [
-                        "openjdk_download",
-                    ]
-                },
-                {
-                    text: "学习路线图",
-                    icon: "icon-park:map-road",
-                    prefix: "learning-roadmap/",
-                    collapsible: true,
-                    expanded: false,
-                    children: [
-                        "frontend",
-                        "go",
-                        "python",
-                    ]
-                },
-                "build_web",
-            ],
+            prefix: "tools/",
+            collapsible: true,
+            expanded: false,
+            children: ["build-web", "git"],
         },
         {
-            text: "官方文档|个人博客",
+            text: "资源导航",
             icon: "icon-park:document-folder",
-            prefix: "official/",
-            children: [
-                "document",
-                "blog",
-                "links",
-            ],
+            prefix: "navigation/",
+            collapsible: true,
+            expanded: false,
+            children: ["links", "platforms"],
         },
         {
-            text: "pdf书籍",
+            text: "读书",
             icon: "icon-park:file-pdf",
-            prefix: "pdf/",
-            children: [
-                "pdf1",
-            ],
+            prefix: "books/",
+            collapsible: true,
+            expanded: false,
+            children: ["naval-almanack"],
         },
     ],
 });

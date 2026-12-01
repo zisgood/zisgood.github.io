@@ -3,7 +3,7 @@ title: Python语言学习路线图
 icon: selfhst:python
 order: 3
 category:
-  - 学习路线图
+  - Python
 tag:
   - 文档记录
 ---

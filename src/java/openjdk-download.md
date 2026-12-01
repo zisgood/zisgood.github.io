@@ -3,7 +3,7 @@ title: openjdk下载
 icon: vscode-icons:file-type-java
 order: 1
 category:
-  - openjdk下载
+  - Java 后端
 tag:
   - jvm
 ---

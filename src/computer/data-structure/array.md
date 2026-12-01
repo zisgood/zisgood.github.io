@@ -3,7 +3,7 @@ title: 数组
 icon: carbon:array
 order: 100
 category:
-  - 个人博客
+  - 计算机基础
 tag:
   - 文档记录
 breadcrumb: true

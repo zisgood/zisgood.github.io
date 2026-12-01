@@ -3,7 +3,7 @@ title: git问题
 icon: selfhst:git
 order: 1
 category:
-  - git报错
+  - 开发工具
 tag:
   - git
 ---
