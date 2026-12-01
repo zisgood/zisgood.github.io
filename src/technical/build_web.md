@@ -1,6 +1,6 @@
 ---
 title: 搭建自己的github博客
-icon: mdi:blog
+icon: selfhst:domain-monitor
 order: 5
 category:
   - 个人博客

@@ -1,6 +1,6 @@
 ---
 title: Python语言学习路线图
-icon: material-symbols:map
+icon: selfhst:python
 order: 3
 category:
   - 学习路线图

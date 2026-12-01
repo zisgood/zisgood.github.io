@@ -1,6 +1,6 @@
 ---
 title: openjdk下载
-icon: material-symbols:download
+icon: vscode-icons:file-type-java
 order: 1
 category:
   - openjdk下载

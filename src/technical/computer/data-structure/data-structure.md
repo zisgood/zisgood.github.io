@@ -1,7 +1,7 @@
 ---
 title: 数据结构
 icon: fluent-color:data-line-20
-order: 1
+order: 100
 category:
   - 个人博客
 tag:

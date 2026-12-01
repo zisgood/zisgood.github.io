@@ -1,6 +1,6 @@
 ---
 title: 网页链接
-icon: material-symbols:link
+icon: selfhst:streamlink
 order: 3
 category:
   - 网页链接

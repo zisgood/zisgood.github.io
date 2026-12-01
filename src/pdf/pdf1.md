@@ -1,6 +1,6 @@
 ---
 title: 拉瓦尔宝典
-icon: material-symbols:book-2
+icon: selfhst:pdfcraft
 order: 1
 category:
   - 书籍

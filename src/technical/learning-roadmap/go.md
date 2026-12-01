@@ -1,6 +1,6 @@
 ---
 title: Go语言学习路线图
-icon: material-symbols:map
+icon: selfhst:golang
 order: 2
 category:
   - 学习路线图

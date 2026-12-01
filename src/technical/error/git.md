@@ -1,6 +1,6 @@
 ---
 title: git问题
-icon: material-symbols:error
+icon: selfhst:git
 order: 1
 category:
   - git报错

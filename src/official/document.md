@@ -1,6 +1,6 @@
 ---
 title: Java技术文档
-icon: devicon:java-wordmark
+icon: selfhst:java
 order: 1
 category:
   - 官方文档

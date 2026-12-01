@@ -1,6 +1,6 @@
 ---
 title: 前端学习路线图
-icon: material-symbols:map
+icon: selfhst:html5
 order: 1
 category:
   - 学习路线图

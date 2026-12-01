@@ -1,0 +1,60 @@
+---
+title: AI agent
+icon: selfhst:hermes-agent
+order: 1
+category:
+  - agent技术
+tag:
+  - AI agent
+---
+
+## AI
+### 博客
+- [告别传统 Text-to-SQL：基于 Spring AI Alibaba 的数据分析智能体 DataAgent 深度解析](https://mp.weixin.qq.com/s/xPB9y5Wvl5_ZJck0ZeJulA)
+- [后端开发转 AI 应用开发学习路线](https://lqn53uggjd7.feishu.cn/wiki/VZMEwd6R2iTwIMk32uNc9wbCnpg)
+- [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/)
+- [Claude Code 拆解：被模仿最多的 Agent 和它刻意为之的简单](https://zhuanlan.zhihu.com/p/2017937590368629250)
+- [OpenHands 拆解：一个事件驱动的 Agent 平台和它的九种记忆策略](https://zhuanlan.zhihu.com/p/2018622455141414279)
+- [教你如何用 JS 实现 Agent 系统认识 Agentic System](https://juejin.cn/user/2858385965324904/posts)
+  - [1.认识 Agentic System](https://juejin.cn/post/7541246432339886143)
+  - [2.开发 ReAct 版本的“深度搜索”](https://juejin.cn/post/7550507065798983715)
+  - [3.借鉴 Cursor 的设计模式实现深度搜索](https://juejin.cn/post/7554225547146002470)
+- [Hugging Face](https://huggingface.co/)
+- [FineWeb: decanting the web for the finest text data at scale](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
+
+### 文字教程
+- [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh)
+- [Hello-Agents](https://github.com/datawhalechina/Hello-Agents)
+- [ai-agent-book](https://github.com/bojieli/ai-agent-book)
+- [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero)
+- [大模型ACP认证教程](https://github.com/AlibabaCloudDocs/aliyun_acp_learning/blob/main/%E5%A4%A7%E6%A8%A1%E5%9E%8BACP%E8%AE%A4%E8%AF%81%E6%95%99%E7%A8%8B/C1_%E8%AF%BE%E7%A8%8B%E5%87%86%E5%A4%87/1_1_%E9%85%8D%E7%BD%AEAI%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83.ipynb)
+- [ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook)
+
+### 视频教程
+- [deeplearning.ai](https://learn.deeplearning.ai/courses/ai-for-everyone/lesson/i76hs/machine-learning)
+- [Karpathy用3.5小时带你搞懂大模型底层逻辑](https://www.bilibili.com/video/BV11vJ962ErR/?spm_id_from=333.788.videopod.sections&vd_source=f18bec443cbf5c704e26577d5399183b)
+- [2026版LangChain教程-康师傅](https://www.bilibili.com/video/BV1rv7A6oEeP/?spm_id_from=333.788.player.switch&vd_source=f18bec443cbf5c704e26577d5399183b&p=2)
+
+### agent框架
+- [langchain](https://docs.langchain.com/)
+- [langchain中文版](https://www.langchain.com.cn/docs/introduction/)
+- [langchain4j](https://docs.langchain4j.dev/)
+- [AgentScope 2.0](https://docs.agentscope.io/zh/versions/2.0.11)
+- [Spring AI Alibaba](https://java2ai.com/)
+- [Spring AI Alibaba Examples](https://github.com/spring-ai-alibaba/examples)
+
+### 项目
+- [cc-mini（Python 版本的极简复刻项目）](https://github.com/e10nMa2k/cc-mini)
+- [gpt-researcher](https://github.com/assafelovic/gpt-researcher/tree/main)
+- [OpenHands](https://github.com/OpenHands/OpenHands)
+- [DataAgent](https://github.com/spring-ai-alibaba/DataAgent/tree/main)
+- [Pi 项目源码](https://github.com/earendil-works/pi)
+- [Pi agent 学习指南](https://github.com/zhoujianbin/pi-agent-guide)
+
+### Claude Code 源码
+- [Learn Claude Code -- 真正的 Agent Harness 工程](https://github.com/shareAI-lab/learn-claude-code/blob/main/README-zh.md)
+- [Learn Claude Code — 源码深度解析](https://github.com/pengr/learn-claude-code)
+- [深入 Claude Code 源码](https://github.com/luyao618/Claude-Code-Source-Study)
+- [Claude Code 泄露完整版客户端源码镜像](https://github.com/didilili/claude-code-source-mirror)
+- [Claude Code 源码还原](https://github.com/hamings1/Claude-Code)
+
