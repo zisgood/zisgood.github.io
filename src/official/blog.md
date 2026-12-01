@@ -32,13 +32,15 @@ tag:
 - [程序员自学网站整理大全（非常详细）零基础入门到精通，收藏这篇就够了](https://blog.csdn.net/Libra1313/article/details/143427307)
 - [手写一个RPC框架](https://www.cnblogs.com/2YSP/p/13545217.html)
 - [我的极客时间](http://8.141.6.243:8090/task/list)
+- [技术文章摘抄](https://learn.lianglianglee.com/)
 - [Go](https://golang.google.cn/)
   - [Effective Go](https://golang.google.cn/doc/effective_go#web_server)
   - [The Go Programming Language Specification](https://golang.google.cn/ref/spec#Characters)
   - [A Tour of Go](https://golang.google.cn/tour/welcome/1)
   - [How to Write Go Code](https://golang.google.cn/doc/code)
 - [TypeScript Handbook](https://www.runoob.com/manual/gitbook/TypeScript/_book/)
-- [Star History](https://github.com/star-history/star-history)
+- [TypeScript 教程](https://www.runoob.com/typescript/ts-tutorial.html)
+- [Star History（ the de facto GitHub star history graph）](https://github.com/star-history/star-history)
 
 ## AI
 ### 博客
