@@ -1,6 +1,6 @@
 ---
 title: 学习平台与资源
-icon: selfhst:streamlink
+icon: fa6-solid:graduation-cap
 order: 2
 category:
   - 资源导航

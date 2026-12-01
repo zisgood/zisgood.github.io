@@ -1,6 +1,6 @@
 ---
 title: 拉瓦尔宝典
-icon: thesvg-color:pdf
+icon: fa6-solid:book-open
 order: 1
 category:
   - 读书

@@ -1,6 +1,6 @@
 ---
 title: 网页链接
-icon: selfhst:streamlink
+icon: fa6-solid:compass
 order: 3
 category:
   - 资源导航

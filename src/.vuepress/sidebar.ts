@@ -36,7 +36,7 @@ export default sidebar({
         },
         {
             text: "AI",
-            icon: "selfhst:hermes-agent",
+            icon: "fa6-solid:robot",
             prefix: "ai/",
             collapsible: true,
             expanded: false,
@@ -62,7 +62,7 @@ export default sidebar({
         },
         {
             text: "资源导航",
-            icon: "icon-park:document-folder",
+            icon: "fa6-solid:compass",
             prefix: "navigation/",
             collapsible: true,
             expanded: false,
@@ -70,7 +70,7 @@ export default sidebar({
         },
         {
             text: "读书",
-            icon: "icon-park:file-pdf",
+            icon: "fa6-solid:book-open",
             prefix: "books/",
             collapsible: true,
             expanded: false,

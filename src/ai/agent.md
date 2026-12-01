@@ -1,6 +1,6 @@
 ---
 title: AI agent
-icon: selfhst:hermes-agent
+icon: fa6-solid:robot
 order: 1
 category:
   - AI

@@ -1,6 +1,6 @@
 ---
 title: openjdk下载
-icon: vscode-icons:file-type-java
+icon: fa6-solid:download
 order: 1
 category:
   - Java 后端
