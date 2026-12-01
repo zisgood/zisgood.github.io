@@ -16,7 +16,7 @@ export default sidebar({
                     children: [
                         {
                             text: "数据结构",
-                            icon: "fluent-color:data-line-20",
+                            icon: "icon-park:tree-list",
                             prefix: "data-structure/",
                             collapsible: true,
                             expanded: true,
@@ -38,7 +38,7 @@ export default sidebar({
                 },
                 {
                     text: "JVM",
-                    icon: "icon-park:jvm",
+                    icon: "icon-park:coffee-machine",
                     prefix: "jvm/",
                     collapsible: true,
                     expanded: true,
@@ -48,7 +48,7 @@ export default sidebar({
                 },
                 {
                     text: "学习路线图",
-                    icon: "icon-park:map",
+                    icon: "icon-park:map-road",
                     prefix: "learning-roadmap/",
                     collapsible: true,
                     expanded: true,
@@ -63,7 +63,7 @@ export default sidebar({
         },
         {
             text: "官方文档|个人博客",
-            icon: "book",
+            icon: "icon-park:document-folder",
             prefix: "official/",
             children: [
                 "document",
@@ -73,7 +73,7 @@ export default sidebar({
         },
         {
             text: "pdf书籍",
-            icon: "book",
+            icon: "icon-park:file-pdf",
             prefix: "pdf/",
             children: [
                 "pdf1",
