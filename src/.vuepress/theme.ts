@@ -11,7 +11,7 @@ export default hopeTheme({
     url: "https://mister-hope.com",
   },
 
-  logo: "/logo.png",
+  logo: "/logo.svg",
 
   repo: "zisgood/zisgood.github.io",
 
@@ -93,10 +93,6 @@ export default hopeTheme({
         hint: "Password",
         password: "4656",
       },
-      "/computer/": {
-        hint: "Password",
-        password: "4656",
-      },
       "/tools/": {
         hint: "Password",
         password: "4656",
@@ -112,39 +108,11 @@ export default hopeTheme({
   // 如果想要实时查看任何改变，启用它。注: 这对更新性能有很大负面影响
   // hotReload: true,
 
-  // 此处开启了很多功能用于演示，你应仅保留用到的功能。
+  // 仅保留实际用到的 markdown 特性 (裁剪未使用项以减小每页共享的 app.js / style.css)
   markdown: {
-    align: true,
-    attrs: true,
-    codeTabs: true,
     component: true,
-    demo: true,
-    figure: true,
     gfm: true,
     imgLazyload: true,
-    imgSize: true,
-    include: true,
-    mark: true,
-    plantuml: true,
-    spoiler: true,
-    stylize: [
-      {
-        matcher: "Recommended",
-        replacer: ({ tag }) => {
-          if (tag === "em")
-            return {
-              tag: "Badge",
-              attrs: { type: "tip" },
-              content: "Recommended",
-            };
-        },
-      },
-    ],
-    sub: true,
-    sup: true,
-    tabs: true,
-    tasklist: true,
-    vPre: true,
     highlighter: {
         type: "shiki",
     },
@@ -198,7 +166,7 @@ export default hopeTheme({
     },
 
     components: {
-      components: ["Badge", "VPCard", "PDF"],
+      components: ["PDF"],
     },
 
     icon: {
