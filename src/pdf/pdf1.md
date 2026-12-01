@@ -1,6 +1,6 @@
 ---
 title: 拉瓦尔宝典
-icon: material-symbols:book-1
+icon: material-symbols:book-2
 order: 1
 category:
   - 书籍
@@ -10,5 +10,5 @@ tag:
 
 # 拉瓦尔宝典
 
-<PDF url="/pdfs/123.pdf" style="height: 1000px;" />
+<PDF url="/pdfs/1.pdf" style="height: 800px;" />
 
