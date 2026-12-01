@@ -49,14 +49,7 @@ export default sidebar({
             collapsible: true,
             expanded: false,
             children: [
-                {
-                    text: "数据结构",
-                    icon: "icon-park:tree-list",
-                    prefix: "data-structure/",
-                    collapsible: true,
-                    expanded: false,
-                    children: ["array"],
-                },
+                "data-structure",
             ],
         },
         {
