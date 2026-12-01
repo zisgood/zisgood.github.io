@@ -71,9 +71,9 @@ tag:
 
 $$
 \begin{aligned}
-a^b a^c &= a^{b+c} \
-\frac{a^b}{a^c} &= a^{b-c} \
-(a^b)^c &= a^{bc} \
+a^b a^c &= a^{b+c} \\
+\frac{a^b}{a^c} &= a^{b-c} \\
+(a^b)^c &= a^{bc} \\
 2^a + 2^a &= 2^{a+1}
 \end{aligned}
 $$
@@ -96,8 +96,8 @@ $$
 对数恒等式：
 $$
 \begin{aligned}
-\log(AB) &= \log A + \log B \
-\log\frac{A}{B} &= \log A - \log B \
+\log(AB) &= \log A + \log B \\
+\log\frac{A}{B} &= \log A - \log B \\
 \log A^B &= B\log A
 \end{aligned}
 $$
