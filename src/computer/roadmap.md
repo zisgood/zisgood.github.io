@@ -1,6 +1,6 @@
 ---
 title: 计算机基础学习路线图
-icon: selfhost:computer
+icon: icon-park:computer
 order: 1
 category:
   - 计算机基础
