@@ -48,9 +48,7 @@ export default sidebar({
             prefix: "computer/",
             collapsible: true,
             expanded: false,
-            children: [
-                "data-structure",
-            ],
+            children: ["roadmap", "data-structure"],
         },
         {
             text: "开发工具",
