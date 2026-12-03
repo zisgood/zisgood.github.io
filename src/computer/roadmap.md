@@ -11,7 +11,9 @@ tag:
 ## 关于计算机底层的东西，推荐一些比较好的书籍
 
 > 原文出处：https://www.zhihu.com/question/51107339
-> 另外这里有个gitee地址，有更多pdf书籍资源：https://gitee.com/wen_liang/books
+> 下面地址有pdf书籍资源：
+> https://gitee.com/wen_liang/books
+> https://gitcode.com/Open-source-documentation-tutorial
 
 2026年还在问计算机底层书单，我的判断很直接：值得学，而且比前几年更值得学。但别再按十年前那套学法，从汇编啃到编译原理，再啃内核源码，啃完人已经麻了，工作也没用上。
 
